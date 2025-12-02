@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FoodFast - Online Food Order</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<header class="top-header">
+    <div class="logo">Food<span>Fast</span></div>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-cta">
+        <a href="#order" class="btn btn-outline">Login</a>
+        <a href="#order" class="btn btn-primary">Sign up</a>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Delicious food delivered to your door</h1>
+        <p>Order from your favourite restaurants and get hot meals delivered in minutes.</p>
+
+        <form class="search-form">
+            <label for="location" class="sr-only">Enter your location</label>
+            <input type="text" id="location" placeholder="Enter delivery location">
+            <button type="submit" class="btn btn-primary">Find Food</button>
+        </form>
+
+        <div class="hero-tags">
+            <span>Free delivery above ₹299</span>
+            <span>Upto 40% OFF on first order</span>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <!-- you can replace with any image path you have -->
+        <div class="mockup-card">
+            <h3>Today’s Special Combo</h3>
+            <p>Cheese Burger + Fries + Coke</p>
+            <p class="price">₹249</p>
+            <button class="btn btn-secondary">Order Now</button>
+        </div>
+    </div>
+</section>
+
+<!-- Category cards -->
+<section class="categories">
+    <h2>Browse by category</h2>
+    <div class="category-grid">
+        <article class="category-card">
+            <h3>Pizza</h3>
+            <p>Cheesy, loaded and oven fresh.</p>
+        </article>
+        <article class="category-card">
+            <h3>Burgers</h3>
+            <p>Grilled patties with soft buns.</p>
+        </article>
+        <article class="category-card">
+            <h3>Indian</h3>
+            <p>Biryanis, thalis and more.</p>
+        </article>
+        <article class="category-card">
+            <h3>Desserts</h3>
+            <p>Cakes, brownies and ice‑creams.</p>
+        </article>
+    </div>
+</section>
+
+<!-- Popular items / Menu -->
+<section id="menu" class="menu">
+    <div class="section-heading">
+        <h2>Popular near you</h2>
+        <p>Select items and proceed to checkout.</p>
+    </div>
+
+    <div class="menu-grid">
+        <article class="menu-card">
+            <h3>Margherita Pizza</h3>
+            <p>Classic cheese pizza with basil.</p>
+            <p class="meta">30–35 mins • Veg</p>
+            <div class="menu-footer">
+                <span class="price">₹199</span>
+                <button class="btn btn-outline-sm">Add</button>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <h3>Paneer Tikka Roll</h3>
+            <p>Spicy grilled paneer wrapped in rumali roti.</p>
+            <p class="meta">25–30 mins • Veg</p>
+            <div class="menu-footer">
+                <span class="price">₹159</span>
+                <button class="btn btn-outline-sm">Add</button>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <h3>Chicken Biryani</h3>
+            <p>Slow cooked rice with tender chicken.</p>
+            <p class="meta">35–40 mins • Non‑veg</p>
+            <div class="menu-footer">
+                <span class="price">₹249</span>
+                <button class="btn btn-outline-sm">Add</button>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <h3>Chocolate Lava Cake</h3>
+            <p>Warm cake with molten centre.</p>
+            <p class="meta">20–25 mins • Desserts</p>
+            <div class="menu-footer">
+                <span class="price">₹99</span>
+                <button class="btn btn-outline-sm">Add</button>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- Offers / Features section -->
+<section id="offers" class="features">
+    <h2>Why order with us</h2>
+    <div class="feature-grid">
+        <article class="feature-card">
+            <h3>Safe delivery</h3>
+            <p>Contactless delivery and hygiene‑checked partners.</p>
+        </article>
+        <article class="feature-card">
+            <h3>Live order tracking</h3>
+            <p>Track your food from kitchen to doorstep.</p>
+        </article>
+        <article class="feature-card">
+            <h3>Multiple payment options</h3>
+            <p>UPI, cards, wallets and cash on delivery.</p>
+        </article>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+    <h2>About FoodFast</h2>
+    <p>FoodFast connects hungry customers with local restaurants in their city.</p>
+    <p>Our mission is to deliver fresh, affordable meals as fast as possible.</p>
+</section>
+
+<!-- Order / Contact form -->
+<section id="order" class="order">
+    <div class="section-heading">
+        <h2>Place a quick order</h2>
+        <p>Fill the form and get your food delivered.</p>
+    </div>
+
+    <form class="order-form">
+        <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+        </div>
+
+        <div class="form-row">
+            <label for="phone">Mobile number</label>
+            <input type="tel" id="phone" placeholder="10 digit mobile number">
+        </div>
+
+        <div class="form-row">
+            <label for="address">Delivery address</label>
+            <textarea id="address" rows="3" placeholder="Flat / House no, Street, City"></textarea>
+        </div>
+
+        <div class="form-row two-col">
+            <div>
+                <label for="food">Food item</label>
+                <select id="food">
+                    <option>Margherita Pizza</option>
+                    <option>Paneer Tikka Roll</option>
+                    <option>Chicken Biryani</option>
+                    <option>Chocolate Lava Cake</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="qty">Quantity</label>
+                <input type="number" id="qty" min="1" value="1">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <label>Payment method</label>
+            <div class="radio-group">
+                <label><input type="radio" name="payment" checked> UPI</label>
+                <label><input type="radio" name="payment"> Card</label>
+                <label><input type="radio" name="payment"> Cash on delivery</label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary wide">Confirm Order</button>
+    </form>
+</section>
+
+<!-- Contact + Footer -->
+<footer id="contact" class="site-footer">
+    <div class="footer-top">
+        <div>
+            <h3>FoodFast</h3>
+            <p>Online food ordering platform for fast and tasty meals.</p>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <p>Email: support@foodfast.in</p>
+            <p>Phone: +91‑98765‑43210</p>
+        </div>
+        <div>
+            <h4>Follow us</h4>
+            <p>Instagram • Facebook • Twitter</p>
+        </div>
+    </div>
+    <p class="footer-bottom">© 2025 FoodFast. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
